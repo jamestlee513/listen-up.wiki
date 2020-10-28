@@ -23,7 +23,7 @@ As a **web-page visiter**, I want to **be able to access my account**, so that I
   - The session will last until the user logs out
 
 ### Acceptance Criteria
-1 . Given that, I'm logged in as a user 
+1 . Given that, I'm login page as a user 
  - When I'm on the /login route 
  - Then there will be a login form with an email and password field and a "login" button to submit the form
 2. 
