@@ -52,7 +52,7 @@ As a **new user**, I want to **be able to sign up**, so that I can **access the 
 - Will they be logged in as soon as they sign up?
   - The user will be logged in as soon as they sign up
 - Where will the user be directed after they successfully sign up?
-  - User will be directed to `\home`
+  - User will be directed to `/home`
 
 ### Acceptance Criteria
 1. TODO
@@ -64,9 +64,44 @@ As a **demo login**, I want to **be able to try the site out without signing up*
 ### Questions
 
 - Where will you be directed once you log in as a demo user?
+  - The user will be directed to `/home`
 - How will the demo user log in?
+  - The user will log in by clicking the `Demo Login` button in the `/login` page
 - What features will the demo users have?
-- Will there be seed data for the demo user?
+  - The demo user have an example profile has pre-seeded playlist data and all other normal user features
 - Will there be tutorial bubbles for the demo user?
+  - Not right now. May implement later
 - How long will the demo session last for the demo user?
+  - The session will last until the user logs out
 
+### Acceptance Criteria
+1. TODO
+
+## Podcasts
+
+As a **logged in user** I want to **see the selected podcast's image, overview, reading status, comments, and ratings**
+
+### Questions
+
+- What does a single podcast display to a user?
+  - The user will be able to see the selected podcast's image, overview, reading status, comments and ratings
+- Will the user be able to add the selected podcast to a podcast playlist from the page?
+  - Yes, the user will be able to select from a dropdown which playlist to add the podcast to
+- Will there be links to different podcast outlets?
+  - The user will have podcast links (apple, spotify, etc) available to redirect to
+- Will the user be able to preview the selected podcast?
+  - Not right now. May implement later
+
+### Acceptance Criteria
+1. TODO
+
+## Playlists
+
+As a **logged in user** I want to be able to **view my podcast playlists**
+
+### Questions
+- Will you be able to see all your playlists?
+  - Yes, the user will be able to see all their playlists on a sidebar
+- In each playlist, how will the podcasts show up?
+  - The user will be able to see the podcasts in a stack
+- What details will show up in each playlist
