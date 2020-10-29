@@ -128,4 +128,62 @@ As a **logged in user** I want to be able to **view my podcast playlists**
   - Yes, the user will be able to see all their playlists on a sidebar
 - In each playlist, how will the podcasts show up?
   - The user will be able to see the podcasts in a stack
-- What details will show up in each playlist
+- What details will show up in each playlist?
+  - For each specific podcast in the playlist, the user will be able to see the podcast picture, name, host(s), average rating, user rating, date listened, date added
+- Will you be able to create your own personal playlists?
+  - Yes, the user will be able to create their own playlists
+- How will the user enter in the information for a new playlist they are creating?
+  - The user will enter the name of the playlist which will show up in their sidebar
+- Will the user be able to delete custom playlists?
+  - Yes, the user will be able to delete their own playlists
+- Will the user be able to rename their custom playlists?
+  - Yes, the user will be able to rename their own playlists
+- Will they be able to sort their playlists (by rating, by title)?
+  - We will implement this feature if time permits
+- Will the user be able to remove a podcast from their playlist?
+  - Yes, there will be a delete button next to the podcast in the playlist
+
+### Acceptance Criteria
+1. TODO
+
+## Reviews
+
+As a **logged in user** I want to be able to **write reviews with ratings and post them to each podcast that I view**.
+
+### Questions
+
+- How will the reviews be displayed to the user?
+  - They will be displayed at the bottom of the podcast's page
+- How long can the review be?
+  - The reviews will be at max 5000 words and 20 words minimum
+- Will other users be able to like and comment specific reviews?
+  - Not right now. May implement later
+- How will ratings be displayed?
+  - They will be displayed as filled in stars out of 5 along with a numeric average
+- Where will users be able to rate and review podcasts?
+  - For now, only on the individual podcast page
+- Will you be able to delete or edit your review?
+  - Yes, users will be able to delete and edit their reviews in the reviews section of the podcast
+- Will users be able to update their ratings of the podcast?
+  - Yes, on the rating feature of the podcasts, users are able to reselect a rating out of 5 stars
+
+### Acceptance Criteria
+1. TODO
+
+## Listen Status
+
+As a **logged-in user** I want to be able to **change the status of the podcast** which will **update my default playlists ('will listen' playlist, 'have listened' playlist, and 'currently listening' playlist)**
+
+### Questions
+
+- What options will the user have under the dropdown for 'Listen Status'?
+  - The user will be able to select 'listened to', 'currently listening', 'want to listen to', and add to other playlists
+- Will the listen status be displayed on the podcast page after it has been selected?
+  - Yes, individual podcasts will display the current playlist that they currently belong to in the drop down
+- Will the playlists show updated podcasts after their status has been changed?
+  - Yes, playlists will be automatically updated with new podcasts
+- Will the added podcasts reflect when they were added to each playlist?
+  - Yes, the time stamp will be added when the podcast is added to the playlist
+
+### Acceptance Criteria
+1. TODO
