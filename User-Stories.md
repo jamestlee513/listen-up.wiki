@@ -3,13 +3,13 @@
 As a **web-page visiter**, I want to **be able to access my account**, so that I can **access my podcast playlists**.
 
 ### Questions
-- Will the user enter a username or an email address to login?
-  - User will login with email and password
+- Will the user enter a username or an email address to log in?
+  - User will login with an email and password
 - What would be the route for login?
-  - User will login via `/login` route
+  - User will log in via the `/login` route
 - What happens if the username does not exist?
-  - Display message `Username does not exist.`
-- What happens if the username / password is incorrect?
+  - Display the message `Username does not exist.`
+- What happens if the username/password is incorrect?
   - Display a message `Username and/or password is incorrect.`
 - Will the user be locked out if they have multiple incorrect password entries?
   - Not right now. May implement later
@@ -17,17 +17,22 @@ As a **web-page visiter**, I want to **be able to access my account**, so that I
   - Not right now. May implement later
 - Where should the user be directed after login?
   - User will be directed to `\home`
-- What kind of log in authentication will we use?
+- What kind of login authentication will we use?
   - We will use token-based auth for now
-- How long will the log in session last?
+- How long will the login session last?
   - The session will last until the user logs out
 
 ### Acceptance Criteria
-1 . Given that, I'm login page as a user 
- - When I'm on the /login route 
- - Then there will be a login form with an email and password field and a "login" button to submit the form
-2. 
-
+1. Given that I am on the home page
+- when I click to login 
+- then I will be redirected to the login route
+2. Given that I am at the login page
+- when I enter my login info 
+- then I will be redirected to the /home page
+3. Given that I enter a username that doesn't exist
+- when I continue to the password
+- then a message will display that it does not exist
+4. Given that I am a 
 
 ## Signup
 
@@ -40,7 +45,7 @@ As a **new user**, I want to **be able to sign up**, so that I can **access the 
 - Will we confirm the password during signup?
   - The user's password will be confirmed on signup
 - What routes should we use for signup?
-  - User will sign up via `/signup` route
+  - User will sign up via the `/signup` route
 - Will we confirm if it's a valid/unique email address?
   - The email address will be checked if it is valid and unique
 - What happens if the user enters the wrong password confirmation?
@@ -55,8 +60,27 @@ As a **new user**, I want to **be able to sign up**, so that I can **access the 
   - User will be directed to `/home`
 
 ### Acceptance Criteria
-1. TODO
-
+1. Given that, I'm on the login page as an existing user 
+ - When I'm on the /login route 
+ - Then there will be a login form with an email and password field and a "login" button to submit the form
+2. Given that, I'm on the login page as a new user
+- When I'm on the login page 
+-Then there will be a button that takes me to the "/signup" route
+3. Given that I'm on the signup page 
+- When the form loads up
+- Then there will be fields to insert email, password, and confirm password. 
+4. Given that the user signup is an email for username
+- When I sign up with an email
+- Then it will check for it to be a valid email and to be unique.
+5. Given that I'm able to enter a password for new user
+- when I insert my password and confirm the password
+- then it will check if meets pw requirements and check that it matches the confirm password
+6. Given that I'm signing up 
+- when I select to create user
+- then a message confirmation will display to confirm that I am at least 13 years old.
+7. Given that I meet all requirements
+- when I submit my information 
+- then it will redirect me to the "/home"
 ## Demo User
 
 As a **demo login**, I want to **be able to try the site out without signing up**.
@@ -66,9 +90,9 @@ As a **demo login**, I want to **be able to try the site out without signing up*
 - Where will you be directed once you log in as a demo user?
   - The user will be directed to `/home`
 - How will the demo user log in?
-  - The user will log in by clicking the `Demo Login` button in the `/login` page
+  - The user will log in by clicking the `Demo Login` button on the `/login` page
 - What features will the demo users have?
-  - The demo user have an example profile has pre-seeded playlist data and all other normal user features
+  - The demo user has an example profile has pre-seeded playlist data and all other normal user features
 - Will there be tutorial bubbles for the demo user?
   - Not right now. May implement later
 - How long will the demo session last for the demo user?
@@ -84,7 +108,7 @@ As a **logged in user** I want to **see the selected podcast's image, overview, 
 ### Questions
 
 - What does a single podcast display to a user?
-  - The user will be able to see the selected podcast's image, overview, reading status, comments and ratings
+  - The user will be able to see the selected podcast's image, overview, reading status, comments, and ratings
 - Will the user be able to add the selected podcast to a podcast playlist from the page?
   - Yes, the user will be able to select from a dropdown which playlist to add the podcast to
 - Will there be links to different podcast outlets?
