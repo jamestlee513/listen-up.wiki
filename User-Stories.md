@@ -269,7 +269,7 @@ As a **logged-in user** I want to be able to **change the status of the podcast*
  - When I'm on the /podcasts/id route
  - Then there will be a drop down menu where I will be able to set a listening status for the selected podcast
 2. When I select an option from the drop down menu
- - Then I will see the changes reflected on the default playlist as well as my custom playlist
+ - Then I will see the changes reflected on the default playlist and/or custom playlist
 3. When I select an option from the drop down menu
  - Then I will see the changes reflected on the actual podcast details section
 4. Given that I'm a logged-in user and
