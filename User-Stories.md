@@ -226,7 +226,23 @@ As a **logged in user** I want to be able to **write reviews with ratings and po
   - Yes, on the rating feature of the podcasts, users are able to reselect a rating out of 5 stars
 
 ### Acceptance Criteria
-1. TODO
+1. Given that I'm a logged-in user and
+ - When I'm on the /podcasts/id route
+ - Then there will be a section under the podcast details showcasing all the reviews
+2. Given that I'm a logged-in user and
+ - When I'm on the /podcasts/id route
+ - Then I will be able to go down to the review section and fill out a form to submit my own review
+3. When I try to fill out the form with over 5000 words and try to click the "submit" button
+ - Then at the top of the form I will receive an error message stating that I have gone over the character limit
+4. When I try to fill out the form with under 20 words and try to click the "submit" button
+ - Then at the top of the form I will receive an error message stating that I have have not provided enough characters to submit my review.
+5. Given that I'm a logged-in user and
+ - When I'm on the /podcasts/id route
+ - Then I will be able to go down to the review section and edit my reviews
+6. When I'm at the reviews section and I click on the "edit" button
+ - Then I will be able to make changes to my review and click a "submit" button to make my changes
+7. When I'm at the reviews section and I click on the "delete" button
+ - Then I will be able to delete my review from the website
 
 ## Listen Status
 
