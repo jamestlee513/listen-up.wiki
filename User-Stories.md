@@ -99,7 +99,30 @@ As a **demo login**, I want to **be able to try the site out without signing up*
   - The session will last until the user logs out
 
 ### Acceptance Criteria
-1. TODO
+1. Given that I am a user without an account on the home page
+  - When I'm on the /login route 
+ - Then there will be a button with the display of 'demo login' that I can click to use more features of the app
+2. Given that I choose to log in as a demo user
+  -When I log in as demo I will directed to the /home route
+  -Then I will see a seed data
+3. Given that I am logged in as a demo user 
+  -When I navigate to a podcast
+  -I will be able to view all podcasts
+  -When I select a playlist from the podcast page
+  -Then that podcast will be added to the demo accounts corresponding playlist
+  -When I select a star rating on a selected podcast
+  -That rating will display as the demo user's rating for the podcast
+5. Given that I am logged in as a demo user and I want to edit playlists
+ -When I select a playlist
+ -Then I will be able to edit the podcasts on the playlist
+ -When I select the podcast list
+ -I will be able to add and name new playlists
+ -I will be able to rename or delete any custom playlists
+4. Given that I want to log out as the demo user
+  -When I click the log-out button I will be redirected to the '/login' route
+  -Then I will not be able to access app features reserved for users
+
+
 
 ## Podcasts
 
