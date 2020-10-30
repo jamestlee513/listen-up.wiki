@@ -243,6 +243,11 @@ As a **logged in user** I want to be able to **write reviews with ratings and po
  - Then I will be able to make changes to my review and click a "submit" button to make my changes
 7. When I'm at the reviews section and I click on the "delete" button
  - Then I will be able to delete my review from the website
+8. Given that I'm a logged-in user and
+ - When I'm on the /podcasts/id route 
+ - Then I will be able to submit a rating for the selected podcast under the podcast details
+9. When I'm at the above the review section and I click on the click the select element button
+ - Then I will be able to submit my rating
 
 ## Listen Status
 
