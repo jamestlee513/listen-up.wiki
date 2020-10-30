@@ -265,4 +265,14 @@ As a **logged-in user** I want to be able to **change the status of the podcast*
   - Yes, the time stamp will be added when the podcast is added to the playlist
 
 ### Acceptance Criteria
-1. TODO
+1. Given that I'm a logged-in user and
+ - When I'm on the /podcasts/id route
+ - Then there will be a drop down menu where I will be able to set a listening status for the selected podcast
+2. When I select an option from the drop down menu
+ - Then I will see the changes reflected on the default playlist as well as my custom playlist
+3. When I select an option from the drop down menu
+ - Then I will see the changes reflected on the actual podcast details section
+4. Given that I'm a logged-in user and
+ - When I'm on the /playlists/id route
+ - Then I will see the date the podcast was added to my playlist
+
