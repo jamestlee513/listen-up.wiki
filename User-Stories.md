@@ -68,25 +68,25 @@ As a **new user**, I want to **be able to sign up**, so that I can **access the 
 ### Acceptance Criteria
 1. Given that, I'm on the login page as an existing user 
  - When I'm on the /login route 
- - Then there will be a login form with an email and password field and a "login" button to submit the form
+   - Then there will be a login form with an email and password field and a "login" button to submit the form
 2. Given that, I'm on the login page as a new user
 - When I'm on the login page 
--Then there will be a button that takes me to the "/signup" route
+  -Then there will be a button that takes me to the "/signup" route
 3. Given that I'm on the signup page 
 - When the form loads up
-- Then there will be fields to insert email, password, and confirm password. 
+  - Then there will be fields to insert email, password, and confirm password. 
 4. Given that the user signup is an email for username
 - When I sign up with an email
-- Then it will check for it to be a valid email and to be unique.
+  - Then it will check for it to be a valid email and to be unique.
 5. Given that I'm able to enter a password for new user
-- when I insert my password and confirm the password
-- then it will check if meets pw requirements and check that it matches the confirm password
+- When I insert my password and confirm the password
+  - Then it will check if meets pw requirements and check that it matches the confirm password
 6. Given that I'm signing up 
-- when I select to create user
-- then a message confirmation will display to confirm that I am at least 13 years old.
+- When I select to create user
+  - Then a message confirmation will display to confirm that I am at least 13 years old.
 7. Given that I meet all requirements
-- when I submit my information 
-- then it will redirect me to the "/home"
+- When I submit my information 
+  - Then it will redirect me to the "/home"
 ## Demo User
 
 As a **demo login**, I want to **be able to try the site out without signing up**.
