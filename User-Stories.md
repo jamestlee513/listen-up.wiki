@@ -179,7 +179,30 @@ As a **logged in user** I want to be able to **view my podcast playlists**
   - Yes, there will be a delete button next to the podcast in the playlist
 
 ### Acceptance Criteria
-1. TODO
+1. **Given** that I am a logged-in user and
+    - **When** I'm on the `/home` route
+      - **Then** there will be a sidebar that allows me to view all my playlists in a column
+      - **Then** the playlists on the sidebar will have a delete option for custom playlists on hover over each playlist
+      - **Then** an option to add a new custom playlist will appear on the sidebar
+      - **Then** an option to rename a custom playlist will appear on hover over each playlist
+    - **When** the delete option for a custom playlist is clicked
+      - **Then** a delete action will be sent to the database and the playlist will be removed from the sidebar
+    - **When** I click the rename option for a playlist
+      - **Then** a text box will appear to rename the playlist
+      - **Then** the changes will update into the database and will be reflected in the sidebar
+    - **When** I select to add a new custom playlist
+      - **Then** a text box will appear so that I can input the name of the playlist
+      - **Then** the playlist will posted into the database and appear in the sidebar
+    - **When** I select a playlist on the sidebar 
+      - **Then** my playlist information and podcasts will populate a list I can scroll through
+      - **Then** the podcasts in my playlist will display the podcast picture, name, host(s), average user rating, user rating, date listened, and date added information
+    - **When** I have a playlist selected and is displaying the containing podcasts
+      - **Then** the option to delete podcasts should appear for each podcast
+    - **When** I click the delete option on a podcast in my selected playlist
+      - **Then** That podcast should be removed from the playlist
+2. **Given** that I am an unauthenticated user
+    - **When** I try to access my playlists
+      - **Then** I will be redirected to the login page
 
 ## Reviews
 
