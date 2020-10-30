@@ -24,15 +24,21 @@ As a **web-page visiter**, I want to **be able to access my account**, so that I
 
 ### Acceptance Criteria
 1. Given that I am on the home page
-- when I click to login 
-- then I will be redirected to the login route
+- When I click to login 
+  - Then I will be redirected to the login route
 2. Given that I am at the login page
-- when I enter my login info 
-- then I will be redirected to the /home page
+- When I enter my login info 
+  - Then I will be redirected to the /home page
 3. Given that I enter a username that doesn't exist
-- when I continue to the password
-- then a message will display that it does not exist
-4. Given that I am a 
+- When I continue to the password
+  - Then a message will display that it does not exist
+4. Given that I am an existing user
+- When I enter an incorrect password
+  - Then a message display saying an incorrect password was entered 
+- When I Log-in with my credentials
+  - Then I will be redirected to the "/home"
+- When I'm the user home page
+  - Then the session will last until the user logs out
 
 ## Signup
 
@@ -140,7 +146,13 @@ As a **logged in user** I want to **see the selected podcast's image, overview, 
   - Not right now. May implement later
 
 ### Acceptance Criteria
-1. TODO
+1. Given that I want to view a single podcast
+- When I select it 
+  - Then it will display the podcast's image, overview, reading status, comments, and ratings
+- When I view the podcast 
+  - Then If I like the podcast I will be able to select the status and add to a playlist
+- When I'm viewing the information 
+  - Then if I want to listen to it I will be able to see the platforms where I can listen to it. 
 
 ## Playlists
 
