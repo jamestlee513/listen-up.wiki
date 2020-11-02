@@ -2,7 +2,7 @@
 ## Users
 | Column Name    | Data Type   | Details |
 | ---------------| ----------- |---------
-| id             | Integer     | not null, primary key |
+| id             | integer     | not null, primary key |
 | firstName      | string      | not null   |
 | lastName       | string      | not null   |
 | email          | string      | not null, unique   |
@@ -13,7 +13,7 @@
 ## Podcasts
 | Column Name    | Data Type   | Details |
 | ---------------| ----------- |---------
-| id             | Integer     | not null, primary key |
+| id             | integer     | not null, primary key |
 | title          | string      | not null   |
 | hostName       | string      | not null   |
 | publisher      | string      |          |
@@ -35,16 +35,35 @@
 ## PodcastsPlaylistsJoin
 | Column Name    | Data Type   | Details |
 | ---------------| ----------- |---------
-| playlistId     | Integer     | not null, fk Playlist.id |
-| podcasttId     | string      | not null, fk Podcast.id  |
+| playlistId     | integer     | not null, fk Playlist.id |
+| podcasttId     | integer     | not null, fk Podcast.id  |
 
 ## Links
 | Column Name    | Data Type   | Details |
 | ---------------| ----------- |---------
-| id             | Integer     | not null, primary key  |
+| id             | integer     | not null, primary key  |
 | URL            | string      | not null,   |
-| podcastId      | string      | not null, fk Podcast.id  |
+| podcastId      | integer     | not null, fk Podcast.id  |
 
+## Ratings
+| Column Name    | Data Type   | Details |
+| ---------------| ----------- |---------
+| id             | integer     | not null, primary key  |
+| rating         | numeric     |  1-5 |
+| userId         | integer     | not null, fk User.id  |
+| podcastId      | integer     | not null, fk Podcast.id  |
+
+## Reviews
+| Column Name    | Data Type   | Details |
+| ---------------| ----------- |---------
+| id             | integer     | not null, primary key  |
+| content        | text        |  char limit 5000 |
+| userId         | integer     | not null, fk User.id  |
+| podcastId      | integer     | not null, fk Podcast.id  |
+
+## ReplysOnReviews
+| Column Name    | Data Type   | Details |
+| ---------------| ----------- |---------
 
 
 
