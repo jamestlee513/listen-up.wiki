@@ -64,7 +64,10 @@
 ## ReplysOnReviews
 | Column Name    | Data Type   | Details |
 | ---------------| ----------- |---------
-
+| id             | integer     | not null, primary key  |
+| content        |  text       |   char limit 5000   |
+| reviewId       |  integer    |  not null, fk Review.id    |
+| userId         |  integer    |  not null, fk User.id    |
 
 
 
