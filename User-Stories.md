@@ -23,22 +23,22 @@ As a **web-page visiter**, I want to **be able to access my account**, so that I
   - The session will last until the user logs out
 
 ### Acceptance Criteria
-1. Given that I am on the home page
-- When I click to login 
-  - Then I will be redirected to the login route
-2. Given that I am at the login page
-- When I enter my login info 
-  - Then I will be redirected to the /home page
-3. Given that I enter a username that doesn't exist
-- When I continue to the password
-  - Then a message will display that it does not exist
-4. Given that I am an existing user
-- When I enter an incorrect password
-  - Then a message display saying an incorrect password was entered 
-- When I Log-in with my credentials
-  - Then I will be redirected to the "/home"
-- When I'm the user home page
-  - Then the session will last until the user logs out
+1. **Given** that I am on the home page
+    - **When** I click to login 
+      - **Then** I will be redirected to the login route
+2. **Given** that I am at the login page
+    - **When** I enter my login info 
+      - **Then** I will be redirected to the /home page
+3. **Given** that I enter a username that doesn't exist
+    - **When** I continue to the password
+      - **Then** a message will display that it does not exist
+4. **Given** that I am an existing user
+    - **When** I enter an incorrect password
+      - **Then** a message display saying an incorrect password was entered 
+    - **When** I Log-in with my credentials
+      - **Then** I will be redirected to the "/home"
+    - **When** I'm the user home page
+      - **Then** the session will last until the user logs out
 
 ## Signup
 
@@ -66,27 +66,28 @@ As a **new user**, I want to **be able to sign up**, so that I can **access the 
   - User will be directed to `/home`
 
 ### Acceptance Criteria
-1. Given that, I'm on the login page as an existing user 
- - When I'm on the /login route 
-   - Then there will be a login form with an email and password field and a "login" button to submit the form
-2. Given that, I'm on the login page as a new user
-- When I'm on the login page 
-  -Then there will be a button that takes me to the "/signup" route
-3. Given that I'm on the signup page 
-- When the form loads up
-  - Then there will be fields to insert email, password, and confirm password. 
-4. Given that the user signup is an email for username
-- When I sign up with an email
-  - Then it will check for it to be a valid email and to be unique.
-5. Given that I'm able to enter a password for new user
-- When I insert my password and confirm the password
-  - Then it will check if meets pw requirements and check that it matches the confirm password
-6. Given that I'm signing up 
-- When I select to create user
-  - Then a message confirmation will display to confirm that I am at least 13 years old.
-7. Given that I meet all requirements
-- When I submit my information 
-  - Then it will redirect me to the "/home"
+1. **Given** that, I'm on the login page as an existing user 
+   - **When** I'm on the /login route 
+     - **Then** there will be a login form with an email and password field and a "login" button to submit the form
+2. **Given** that, I'm on the login page as a new user
+    - **When** I'm on the login page 
+      - **Then** there will be a button that takes me to the "/signup" route
+3. **Given** that I'm on the signup page 
+    - **When** the form loads up
+      - **Then** there will be fields to insert email, password, and confirm password. 
+4. **Given** that the user signup is an email for username
+    - **When** I sign up with an email
+      - **Then** it will check for it to be a valid email and to be unique.
+5. **Given** that I'm able to enter a password for new user
+    - **When** I insert my password and confirm the password
+      - **Then** it will check if meets pw requirements and check that it matches the confirm password
+6. **Given** that I'm signing up 
+    - **When** I select to create user
+      - **Then** a message confirmation will display to confirm that I am at least 13 years old.
+7. **Given** that I meet all requirements
+    - **When** I submit my information 
+      - **Then** it will redirect me to the "/home"
+      
 ## Demo User
 
 As a **demo login**, I want to **be able to try the site out without signing up**.
@@ -105,28 +106,28 @@ As a **demo login**, I want to **be able to try the site out without signing up*
   - The session will last until the user logs out
 
 ### Acceptance Criteria
-1. Given that I am a user without an account on the home page
-- When I'm on the /login route 
-  - Then there will be a button with the display of 'demo login' that I can click to use more features of the app
-2. Given that I choose to log in as a demo user
-- When I log in as demo I will directed to the /home route
-  - Then I will see a seed data
-3. Given that I am logged in as a demo user 
-- When I navigate to a podcast
-  - I will be able to view all podcasts
-- When I select a playlist from the podcast page
-  - Then that podcast will be added to the demo accounts corresponding playlist
-- When I select a star rating on a selected podcast
-  - That rating will display as the demo user's rating for the podcast
-4. Given that I am logged in as a demo user and I want to edit playlists
-- When I select a playlist
-  - Then I will be able to edit the podcasts on the playlist
-- When I select the podcast list
-  - I will be able to add and name new playlists
-  - I will be able to rename or delete any custom playlists
-5. Given that I want to log out as the demo user
-- When I click the log-out button I will be redirected to the '/login' route
-  - Then I will not be able to access app features reserved for users
+1. **Given** that I am a user without an account on the home page
+    - **When** I'm on the /login route 
+      - **Then** there will be a button with the display of 'demo login' that I can click to use more features of the app
+2. **Given** that I choose to log in as a demo user
+    - **When** I log in as demo I will directed to the /home route
+      - **Then** I will see a seed data
+3. **Given** that I am logged in as a demo user 
+    - **When** I navigate to a podcast
+      - **Then** I will be able to view all podcasts
+    - **When** I select a playlist from the podcast page
+      - **Then** that podcast will be added to the demo accounts corresponding playlist
+    - **When** I select a star rating on a selected podcast
+      - That rating will display as the demo user's rating for the podcast
+4. **Given** that I am logged in as a demo user and I want to edit playlists
+    - **When** I select a playlist
+      - **Then** I will be able to edit the podcasts on the playlist
+    - **When** I select the podcast list
+      - **Then** I will be able to add and name new playlists
+      - **Then** I will be able to rename or delete any custom playlists
+5. **Given** that I want to log out as the demo user
+    - **When** I click the log-out button I will be redirected to the '/login' route
+      - **Then** I will not be able to access app features reserved for users
 
 
 
@@ -146,13 +147,13 @@ As a **logged in user** I want to **see the selected podcast's image, overview, 
   - Not right now. May implement later
 
 ### Acceptance Criteria
-1. Given that I want to view a single podcast
-- When I select it 
-  - Then it will display the podcast's image, overview, reading status, comments, and ratings
-- When I view the podcast 
-  - Then If I like the podcast I will be able to select the status and add to a playlist
-- When I'm viewing the information 
-  - Then if I want to listen to it I will be able to see the platforms where I can listen to it. 
+1. **Given** that I want to view a single podcast
+    - **When** I select it 
+      - **Then** it will display the podcast's image, overview, reading status, comments, and ratings
+    - **When** I view the podcast 
+      - **Then** If I like the podcast I will be able to select the status and add to a playlist
+    - **When** I'm viewing the information 
+      - **Then** if I want to listen to it I will be able to see the platforms where I can listen to it. 
 
 ## Playlists
 
@@ -226,28 +227,28 @@ As a **logged in user** I want to be able to **write reviews with ratings and po
   - Yes, on the rating feature of the podcasts, users are able to reselect a rating out of 5 stars
 
 ### Acceptance Criteria
-1. Given that I'm a logged-in user and
- - When I'm on the /podcasts/id route
- - Then there will be a section under the podcast details showcasing all the reviews
-2. Given that I'm a logged-in user and
- - When I'm on the /podcasts/id route
- - Then I will be able to go down to the review section and fill out a form to submit my own review
-3. When I try to fill out the form with over 5000 words and try to click the "submit" button
- - Then at the top of the form I will receive an error message stating that I have gone over the character limit
-4. When I try to fill out the form with under 20 words and try to click the "submit" button
- - Then at the top of the form I will receive an error message stating that I have have not provided enough characters to submit my review.
-5. Given that I'm a logged-in user and
- - When I'm on the /podcasts/id route
- - Then I will be able to go down to the review section and edit my reviews
-6. When I'm at the reviews section and I click on the "edit" button
- - Then I will be able to make changes to my review and click a "submit" button to make my changes
-7. When I'm at the reviews section and I click on the "delete" button
- - Then I will be able to delete my review from the website
-8. Given that I'm a logged-in user and
- - When I'm on the /podcasts/id route 
- - Then I will be able to submit a rating for the selected podcast under the podcast details
-9. When I'm at the above the review section and I click on the click the select element button
- - Then I will be able to submit my rating
+1. **Given** that I'm a logged-in user and
+    - **When** I'm on the /podcasts/id route
+       - **Then** there will be a section under the podcast details showcasing all the reviews
+2. **Given** that I'm a logged-in user and
+   - **When** I'm on the /podcasts/id route
+     - **Then** I will be able to go down to the review section and fill out a form to submit my own review
+   - **When** I try to fill out the form with over 5000 words and try to click the "submit" button
+     - **Then** at the top of the form I will receive an error message stating that I have gone over the character limit
+   - **When** I try to fill out the form with under 20 words and try to click the "submit" button
+     - **Then** at the top of the form I will receive an error message stating that I have have not provided enough characters to submit my review.
+3. **Given** that I'm a logged-in user and
+    - **When** I'm on the /podcasts/id route
+      - **Then** I will be able to go down to the review section and edit my reviews
+    - **When** I'm at the reviews section and I click on the "edit" button
+      - **Then** I will be able to make changes to my review and click a "submit" button to make my changes
+    - **When** I'm at the reviews section and I click on the "delete" button
+      - **Then** I will be able to delete my review from the website
+4. **Given** that I'm a logged-in user and
+   - **When** I'm on the /podcasts/id route 
+      - **Then** I will be able to submit a rating for the selected podcast under the podcast details
+   - **When** I'm at the above the review section and I click on the click the select element button
+      - **Then** I will be able to submit my rating
 
 ## Listen Status
 
@@ -265,14 +266,14 @@ As a **logged-in user** I want to be able to **change the status of the podcast*
   - Yes, the time stamp will be added when the podcast is added to the playlist
 
 ### Acceptance Criteria
-1. Given that I'm a logged-in user and
- - When I'm on the /podcasts/id route
- - Then there will be a drop down menu where I will be able to set a listening status for the selected podcast
-2. When I select an option from the drop down menu
- - Then I will see the changes reflected on the default playlist and/or custom playlist
-3. When I select an option from the drop down menu
- - Then I will see the changes reflected on the actual podcast details section
-4. Given that I'm a logged-in user and
- - When I'm on the /playlists/id route
- - Then I will see the date the podcast was added to my playlist
+1. **Given** that I'm a logged-in user and
+   - **When** I'm on the /podcasts/id route
+     - **Then** there will be a drop down menu where I will be able to set a listening status for the selected podcast
+   - **When** I select an option from the drop down menu
+     - **Then** I will see the changes reflected on the default playlist and/or custom playlist
+   - **When** I select an option from the drop down menu
+     - **Then** I will see the changes reflected on the actual podcast details section
+2. **Given** that I'm a logged-in user and
+   - **When** I'm on the /playlists/id route
+     - **Then** I will see the date the podcast was added to my playlist
 
